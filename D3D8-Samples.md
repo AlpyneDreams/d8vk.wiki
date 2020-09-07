@@ -6,9 +6,9 @@
 | dxtex                                                     | ❌                       | MFC                                             |
 | enhancedmesh                                              | ✅                       | Subdivision                                     |
 | envmapping (cubemap, fisheye, spheremap)                  | ✅                       | Cubemap Texture, RTT                            |
-| mfcfog                                                    | ❌                       | MFC, Fog                                        |
+| mfcfog                                                    | ✅                       | MFC, Fog                                        |
 | mfcpixelshader                                            | ❌                       | MFC, Pixel Shader                               |
-| mfctex                                                    | ❌                       | MFC, Multitexturing                             |
+| mfctex                                                    | ✅                       | MFC, Multitexturing                             |
 | optimizedmesh                                             | ✅                       |                                                 |
 | pick                                                      | ✅                       |                                                 |
 | pointsprites                                              | ✅                       |                                                 |
