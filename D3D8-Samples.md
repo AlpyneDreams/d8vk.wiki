@@ -3,7 +3,7 @@
 | Tutorials 1-6                                             | ✅                       | Basic Rendering                                 |
 | clipmirror                                                | ✅                       | Clip Planes                                     |
 | dolphinvs                                                 | ❌                       | Vertex Shaders                                  |
-| dxtex                                                     | ❌                       | MFC                                             |
+| dxtex                                                     | ⚠️ Untested              | MFC                                             |
 | enhancedmesh                                              | ✅                       | Subdivision                                     |
 | envmapping (cubemap, fisheye, spheremap)                  | ✅                       | Cubemap Texture, RTT                            |
 | mfcfog                                                    | ✅                       | MFC, Fog                                        |
