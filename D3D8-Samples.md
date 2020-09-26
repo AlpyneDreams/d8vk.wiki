@@ -2,7 +2,7 @@
 |-----------------------------------------------------------|-------------------------|-------------------------------------------------|
 | Tutorials 1-6                                             | ✅                       | Basic Rendering                                 |
 | clipmirror                                                | ✅                       | Clip Planes                                     |
-| dolphinvs                                                 | ❌                       | Vertex Shaders                                  |
+| dolphinvs                                                 | ✅                       | Vertex Shaders                                  |
 | dxtex                                                     | ⚠️ Untested              | MFC                                             |
 | enhancedmesh                                              | ✅                       | Subdivision                                     |
 | envmapping (cubemap, fisheye, spheremap)                  | ✅                       | Cubemap Texture, RTT                            |
@@ -17,7 +17,7 @@
 | skinnedmesh                                               | ⚠️ Broken With Indexed   | Skinning                                        |
 | stencilbuffer (shadowvolume, stencildepth, stencilmirror) | ✅                       | Stencil Buffer, User Pointer (for shadowvolume) |
 | text3d                                                    | ✅                       | Textures, Locking, Surfaces                     |
-| vertexblend                                               | ⚠️ Without Vertex Shader | Shader Constants, Vertex Shader                 |
-| vertexshader                                              | ❌                       | Vertex Shader                                   |
+| vertexblend                                               | ✅                       | Shader Constants, Vertex Shader                 |
+| vertexshader                                              | ✅                       | Vertex Shader                                   |
 | volumetexture                                             | ❌                       | Volume Texture                                  |
 | water                                                     | ❌                       | Effects (D3DX)                                  |
