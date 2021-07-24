@@ -17,7 +17,7 @@
 | skinnedmesh                                               | ⚠️ Broken With Indexed   | Skinning                                        |
 | stencilbuffer (shadowvolume, stencildepth, stencilmirror) | ✅                       | Stencil Buffer, User Pointer (for shadowvolume) |
 | text3d                                                    | ✅                       | Textures, Locking, Surfaces                     |
-| vertexblend                                               | ✅                       | Shader Constants, Vertex Shader                 |
-| vertexshader                                              | ✅                       | Vertex Shader                                   |
+| vertexblend                                               | ⚠️                       | Shader Constants, Vertex Shader                 |
+| vertexshader                                              | ⚠️                       | Vertex Shader                                   |
 | volumetexture                                             | ❌                       | Volume Texture                                  |
 | water                                                     | ❌                       | Effects (D3DX)                                  |
