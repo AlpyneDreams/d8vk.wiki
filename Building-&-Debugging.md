@@ -6,6 +6,8 @@ For development, use `./setup-dxvk.sh --symlink` to install symlinks to the DLLs
 
 If using Steam, you should instead create symlinks to `d3d9.dll` and `d3d8.dll` in `<proton install>/files/lib/wine/dxvk`.
 
+HACK: You will have to edit `proton` in your Proton install and change `dxvkfiles` on line 918 to include `"d3d8"`. You will also want to make sure there is a file called `d3d8.dll` in `files/lib64/wine/dxvk` too otherwise Proton fails.
+
 # Debugging
 
 Debugging 32-bit programs on a 64-bit machine on Wine, often programs without debug symbols, can be quite difficult.
