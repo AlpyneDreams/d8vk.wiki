@@ -4,6 +4,8 @@ To build d8vk, you will need to perform a 32-bit build using the `build-win32.tx
 
 For development, use `./setup-dxvk.sh --symlink` to install symlinks to the DLLs you built to your `WINEPREFIX`.
 
+If using Steam, you should instead create symlinks to `d3d9.dll` and `d3d8.dll` in `<proton install>/files/lib/wine/dxvk`.
+
 # Debugging
 
 Debugging 32-bit programs on a 64-bit machine on Wine, often programs without debug symbols, can be quite difficult.
