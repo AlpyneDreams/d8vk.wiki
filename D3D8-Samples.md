@@ -8,6 +8,8 @@ Working
 - BumpWaves
 - DotProduct3
 - Emboss
+- Lighting
+- VolumeFog
 
 Launching (may not be functional)
 - Cull
@@ -15,7 +17,7 @@ Launching (may not be functional)
 
 Broken
 - BumpSelfShadow
-- VolumeFog
+
 
 
 ### DX8 Samples
@@ -24,7 +26,7 @@ Broken
 |-----------------------------------------------------------|-------------------------|-------------------------------------------------|
 | Tutorials 1-6                                             | ✅                       | Basic Rendering                                 |
 | clipmirror                                                | ✅✅                      | Clip Planes                                     |
-| dolphinvs                                                 | ❌ (regression?)         | Vertex Shaders                                  |
+| dolphinvs                                                 | ✅✅                      | Vertex Shaders                                  |
 | dxtex                                                     | ⚠️ Untested              | MFC                                             |
 | enhancedmesh                                              | ✅✅                      | Subdivision                                     |
 | envmapping (cubemap, fisheye, spheremap)                  | ⚠️ spheremap Broken      | Cubemap Texture, RTT                            |
@@ -36,10 +38,10 @@ Broken
 | pointsprites                                              | ✅✅                      |                                                 |
 | progressivemesh                                           | ✅✅                      | Progressive Mesh (D3DX)                         |
 | rtpatch                                                   | ❌ Not Supported by d9vk | Rect Patches                                    |
-| skinnedmesh                                               | ❌ (regression?)   | Skinning                                        |
+| skinnedmesh                                               | ✅✅                      | Skinning                                        |
 | stencilbuffer (shadowvolume, stencildepth, stencilmirror) | ✅✅                      | Stencil Buffer, User Pointer (for shadowvolume) |
 | text3d                                                    | ✅✅                      | Textures, Locking, Surfaces                     |
 | vertexblend                                               | ✅✅                     | Shader Constants, Vertex Shader                 |
-| vertexshader                                              | ❌ (regression?) | Vertex Shader                                   |
+| vertexshader                                              | ✅✅                     | Vertex Shader                                   |
 | volumetexture                                             | ❌                       | Volume Texture                                  |
 | water                                                     | ❌                       | Effects (D3DX)                                  |
