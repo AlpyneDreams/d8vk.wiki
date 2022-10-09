@@ -28,5 +28,5 @@ gdb -x <path to WineReload.py> -ex run --args <wine executable> <target .exe> [a
 When you get your first `SIGUSR1`, run the GDB command `wine-reload` (or `wr`) to load debug symbols etc.
 - And then execute `continue`
 - After that, you shouldn't get another `SIGUSR1`
-- If you don't ever get a `SIGUSR1` I suggest calling `debugbreak();` in [`Direct3DCreate8`](https://github.com/AlpyneDreams/d8vk/blob/master/src/d3d8/d3d8_main.cpp#L27).
+- If you don't ever get a `SIGUSR1` I suggest calling `__debugbreak();` in [`Direct3DCreate8`](https://github.com/AlpyneDreams/d8vk/blob/master/src/d3d8/d3d8_main.cpp#L27).
 - You must run `wine-reload` *after* d3d8.dll is loaded.
