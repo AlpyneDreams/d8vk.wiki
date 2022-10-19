@@ -3,6 +3,7 @@ Welcome to the d8vk wiki!
 Reported to work on Linux (may still contain bugs):
 - Deus Ex: Invisible War
 - Syberia II
+- GTA III (buggy)
 
 Known to work on Windows only (or not yet tested on Linux):
 - Metal Gear Solid 2
