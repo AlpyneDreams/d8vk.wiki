@@ -30,7 +30,6 @@ Support planned (these may work, but haven't been tested!):
 - Tony Hawk's Pro Skater 4
 - Unreal II: The Awakening
 - Unreal Tournament 2004
+- Arma: Cold War Assault
 - Big Rigs: Over the Road Racing
 - [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
-
-
