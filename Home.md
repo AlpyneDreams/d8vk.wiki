@@ -1,8 +1,11 @@
 Welcome to the d8vk wiki!
 
-Currently supported games (known to work on Windows):
-- Metal Gear Solid 2
+Reported to work on Linux (may still contain bugs):
 - Deus Ex: Invisible War
+- Syberia II
+
+Known to work on Windows only (or not yet tested on Linux):
+- Metal Gear Solid 2
 - Hotline Miami (and potentially other legacy GameMaker games)
 - Duke Nukem Forever (2001 Build)
 
@@ -27,6 +30,7 @@ Support planned (these may work, but haven't been tested!):
 - Tony Hawk's Pro Skater 4
 - Unreal II: The Awakening
 - Unreal Tournament 2004
+- Big Rigs: Over the Road Racing
 - [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
 
 
