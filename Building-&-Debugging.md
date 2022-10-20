@@ -1,12 +1,25 @@
 # Building
 
-To build d8vk, you will need to perform a 32-bit build using the `build-win32.txt` cross file. See the README for a bit more info.
+To build a dev build of d8vk, run the following handy helper script:
+```sh
+./build_d3d8.sh main build --dev-build
+```
 
-For development, use `./setup-dxvk.sh --symlink` to install symlinks to the DLLs you built to your `WINEPREFIX`.
+Where `build` is your builds folder and `main` is an arbitrary name for this build.
 
-If using Steam, you should instead create symlinks to `d3d9.dll` and `d3d8.dll` in `<proton install>/files/lib/wine/dxvk`.
+# Installing
 
-HACK: You will have to edit `proton` in your Proton install and change `dxvkfiles` on line 918 to include `"d3d8"`. You will also want to make sure there is a file called `d3d8.dll` in `files/lib64/wine/dxvk` too otherwise Proton fails.
+To install d8vk for a specific Steam app:
+```sh
+./build/dxvk-main/setup_d3d8.sh install --app <App ID> --symlink
+```
+Where `<App ID>` is the numeric app ID of the Steam game.
+
+To install to a custom `WINEPREFIX`:
+```sh
+./build/dxvk-main/setup_d3d8.sh install --no-proton --symlink
+```
+
 
 # Debugging
 
