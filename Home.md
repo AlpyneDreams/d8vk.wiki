@@ -3,6 +3,7 @@ Welcome to the d8vk wiki!
 Reported to work on Linux (may still contain bugs):
 - Deus Ex: Invisible War
 - Syberia II
+- Postal 2
 - GTA III (buggy)
 
 Known to work on Windows only (or not yet tested on Linux):
@@ -11,7 +12,6 @@ Known to work on Windows only (or not yet tested on Linux):
 - Duke Nukem Forever (2001 Build)
 
 Support planned (these may work, but haven't been tested!):
-- Postal 2
 - Source Engine Games
 - Grand Theft Auto III
 - Grand Theft Auto: Vice City
