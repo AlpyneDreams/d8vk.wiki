@@ -9,6 +9,8 @@ Where `build` is your builds folder and `main` is an arbitrary name for this bui
 
 # Installing
 
+If your steamapps folder is somewhere other than your home directory, export the `STEAMAPPS` environment var to point to it (steamapps, not common) first.
+
 To install d8vk for a specific Steam app:
 ```sh
 ./build/dxvk-main/setup_d3d8.sh install --app <App ID> --symlink
