@@ -1,6 +1,6 @@
 Welcome to the d8vk wiki!
 
-Reported to work on Linux (may still contain bug - test these too!):
+Reported to work on Linux (may still contain bugs - test these too!):
 - Deus Ex: Invisible War
 - Syberia II
 - Postal 2
