@@ -6,6 +6,8 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Postal 2
 - Mafia
 - Killing Floor
+- The Simpsons: Hit & Run
+- True Crime: Streets of LA
 
 Working on Linux, but with notable bugs:
 - Grand Theft Auto III
@@ -29,7 +31,6 @@ Support planned (these may work, but haven't been tested!):
 - Silent Hill 2: Director's Cut
 - Silent Hill 3
 - Silent Hill 4: The Room
-- The Simpsons: Hit & Run
 - Tony Hawk's Pro Skater 4
 - Unreal II: The Awakening
 - Unreal Tournament 2004
