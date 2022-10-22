@@ -13,6 +13,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Silent Hill 3
 - Spider-Man 2
 - Syberia II
+- The Lord of the Rings: The Return of the King
 - The Simpsons: Hit & Run
 - True Crime: Streets of LA
 - Unreal Tournament 2004
