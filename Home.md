@@ -19,7 +19,9 @@ Reported to work on Linux (may still contain bugs - test these too!):
 
 Working on Linux, but with notable bugs:
 - Grand Theft Auto III
+- Shrek 2
 - The Elder Scrolls III: Morrowind
+- The Temple of Elemental Evil
 - Hotline Miami (and potentially other legacy GameMaker games)
 
 Known to work on Windows only (or not yet tested on Linux):
@@ -35,9 +37,7 @@ Support planned (these may work, but haven't been tested!):
 - Sam & Max: Beyond Time and Space
 - Serious Sam: The First Encounter
 - Serious Sam: The Second Encounter
-- Shrek 2
 - Silent Hill 4: The Room
-- The Temple of Elemental Evil
 - Tony Hawk's Pro Skater 4
 - Unreal II: The Awakening
 - Arma: Cold War Assault
