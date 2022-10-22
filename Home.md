@@ -13,6 +13,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Silent Hill 3
 - Spider-Man 2
 - Syberia II
+- The Elder Scrolls III: Morrowind
 - The Lord of the Rings: The Return of the King
 - The Simpsons: Hit & Run
 - True Crime: Streets of LA
@@ -21,7 +22,6 @@ Reported to work on Linux (may still contain bugs - test these too!):
 Working on Linux, but with notable bugs:
 - Grand Theft Auto III
 - Shrek 2
-- The Elder Scrolls III: Morrowind
 - The Temple of Elemental Evil
 - Hotline Miami (and potentially other legacy GameMaker games)
 
