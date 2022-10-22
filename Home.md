@@ -2,12 +2,16 @@ Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
 - Deus Ex: Invisible War
+- Freelancer
+- Gang Garrison 2
 - Killing Floor
+- Legacy of Kain: Blood Omen 2
 - Mafia
 - Max Payne
 - Postal 2
 - Silent Hill 2
 - Silent Hill 3
+- Spider-Man 2
 - Syberia II
 - The Simpsons: Hit & Run
 - True Crime: Streets of LA
@@ -31,6 +35,7 @@ Support planned (these may work, but haven't been tested!):
 - Sam & Max: Beyond Time and Space
 - Serious Sam: The First Encounter
 - Serious Sam: The Second Encounter
+- Shrek 2
 - Silent Hill 4: The Room
 - The Temple of Elemental Evil
 - Tony Hawk's Pro Skater 4
