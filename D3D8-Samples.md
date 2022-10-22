@@ -29,7 +29,7 @@ Broken
 | dolphinvs                                                 | ✅✅                      | Vertex Shaders                                  |
 | dxtex                                                     | ⚠️ Untested              | MFC                                             |
 | enhancedmesh                                              | ✅✅                      | Subdivision                                     |
-| envmapping (cubemap, fisheye, spheremap)                  | ⚠️ spheremap Broken      | Cubemap Texture, RTT                            |
+| envmapping (cubemap, fisheye, spheremap)                  | ✅✅                     | Cubemap Texture, RTT                            |
 | mfcfog                                                    | ❌ Child Window Issue    | MFC, Fog                                        |
 | mfcpixelshader                                            | ❌                       | MFC, Pixel Shader                               |
 | mfctex                                                    | ❌                       | MFC, Multitexturing                             |
