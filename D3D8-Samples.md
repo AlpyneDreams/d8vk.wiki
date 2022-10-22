@@ -43,5 +43,5 @@ Broken
 | text3d                                                    | ✅✅                      | Textures, Locking, Surfaces                     |
 | vertexblend                                               | ✅✅                     | Shader Constants, Vertex Shader                 |
 | vertexshader                                              | ✅✅                     | Vertex Shader                                   |
-| volumetexture                                             | ❌                       | Volume Texture                                  |
-| water                                                     | ❌                       | Effects (D3DX)                                  |
+| volumetexture (Seizure Warning)                           | ✅✅                     | Volume Texture                                  |
+| water                                                     | ✅✅                     | Effects (D3DX)                                  |
