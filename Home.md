@@ -4,7 +4,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Deus Ex: Invisible War
 - Freelancer
 - Gang Garrison 2
-- Indiana Jones and the Emperor's Tomb
+- Hotline Miami
 - Killing Floor
 - Legacy of Kain: Blood Omen 2
 - Mafia
@@ -22,9 +22,9 @@ Reported to work on Linux (may still contain bugs - test these too!):
 
 Working on Linux, but with notable bugs:
 - Grand Theft Auto III
+- Indiana Jones and the Emperor's Tomb
 - Shrek 2
 - The Temple of Elemental Evil
-- Hotline Miami (and potentially other legacy GameMaker games)
 
 Known to work on Windows only (or not yet tested on Linux):
 - Metal Gear Solid 2
