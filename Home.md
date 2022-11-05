@@ -5,6 +5,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Freelancer
 - Gang Garrison 2
 - Hotline Miami
+- Indiana Jones and the Emperor's Tomb
 - Killing Floor
 - Legacy of Kain: Blood Omen 2
 - Mafia
@@ -22,7 +23,6 @@ Reported to work on Linux (may still contain bugs - test these too!):
 
 Working on Linux, but with notable bugs:
 - Grand Theft Auto III
-- Indiana Jones and the Emperor's Tomb
 - Shrek 2
 - The Temple of Elemental Evil
 
