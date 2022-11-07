@@ -4,6 +4,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Deus Ex: Invisible War
 - Freelancer
 - Gang Garrison 2
+- Grand Theft Auto: Vice City
 - Hotline Miami
 - Indiana Jones and the Emperor's Tomb
 - Killing Floor
@@ -32,7 +33,6 @@ Known to work on Windows only (or not yet tested on Linux):
 
 Support planned (these may work, but haven't been tested!):
 - Source Engine Games
-- Grand Theft Auto: Vice City
 - Max Payne 2
 - Manhunt
 - Sam & Max Save the World
