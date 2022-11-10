@@ -1,6 +1,7 @@
 Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
+- Age of Mythology
 - Deus Ex: Invisible War
 - Freelancer
 - Gang Garrison 2
