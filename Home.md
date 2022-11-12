@@ -2,9 +2,11 @@ Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
 - Age of Mythology
+- Arma: Cold War Assault
 - Deus Ex: Invisible War
 - Freelancer
 - Gang Garrison 2
+- Grand Theft Auto III
 - Grand Theft Auto: Vice City
 - Hotline Miami
 - Indiana Jones and the Emperor's Tomb
@@ -24,8 +26,9 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Unreal Tournament 2004
 
 Working on Linux, but with notable bugs:
-- Grand Theft Auto III
+- Manhunt
 - Shrek 2
+- Tony Hawk's Pro Skater 4
 - The Temple of Elemental Evil
 
 Known to work on Windows only (or not yet tested on Linux):
@@ -35,15 +38,12 @@ Known to work on Windows only (or not yet tested on Linux):
 Support planned (these may work, but haven't been tested!):
 - Source Engine Games
 - Max Payne 2
-- Manhunt
 - Sam & Max Save the World
 - Sam & Max: Beyond Time and Space
 - Serious Sam: The First Encounter
 - Serious Sam: The Second Encounter
 - Silent Hill 4: The Room
-- Tony Hawk's Pro Skater 4
 - Unreal II: The Awakening
-- Arma: Cold War Assault
 - (Various Touhou games)
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
 - Big Rigs: Over the Road Racing
