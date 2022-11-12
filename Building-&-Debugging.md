@@ -13,9 +13,10 @@ If your steamapps folder is somewhere other than your home directory, export the
 
 To install d8vk for a specific Steam app:
 ```sh
-./build/dxvk-main/setup_d3d8.sh install --app <App ID> --symlink
+./build/dxvk-main/setup_d3d8.sh install --app <App ID>
 ```
-Where `<App ID>` is the numeric app ID of the Steam game.
+- Where `<App ID>` is the numeric app ID of the Steam game.
+- Add `--symlink` if you're developing so you don't have to constantly reinstall. But note that this might not work across separate drives or filesystems.
 
 To install to a custom `WINEPREFIX`:
 ```sh
