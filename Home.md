@@ -1,7 +1,11 @@
 Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
+- 7 Wonders Magical Mystery Tour
+- Advent Rising
 - Age of Mythology
+- A.I.M 2 Clan Wars
+- AquaNox
 - Arma: Cold War Assault
 - Deus Ex: Invisible War
 - Freelancer
@@ -12,6 +16,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Indiana Jones and the Emperor's Tomb
 - Killing Floor
 - Legacy of Kain: Blood Omen 2
+- Legacy of Kain: Soul Reaver 2
 - Mafia
 - Max Payne
 - Postal 2
