@@ -1,6 +1,7 @@
 Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
+- Advent Rising
 - 7 Wonders Magical Mystery Tour
 - Age of Mythology
 - A.I.M 2 Clan Wars
@@ -30,7 +31,6 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Unreal Tournament 2004
 
 Working on Linux, but with notable bugs:
-- Advent Rising
 - Manhunt
 - Shrek 2
 - Tony Hawk's Pro Skater 4
