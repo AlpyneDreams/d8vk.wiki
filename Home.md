@@ -28,6 +28,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - The Lord of the Rings: The Return of the King
 - The Simpsons: Hit & Run
 - True Crime: Streets of LA
+- Unreal II: The Awakening
 - Unreal Tournament 2004
 
 Working on Linux, but with notable bugs:
@@ -48,7 +49,6 @@ Support planned (these may work, but haven't been tested!):
 - Serious Sam: The First Encounter
 - Serious Sam: The Second Encounter
 - Silent Hill 4: The Room
-- Unreal II: The Awakening
 - (Various Touhou games)
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
 - Big Rigs: Over the Road Racing
