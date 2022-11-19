@@ -36,6 +36,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 Working on Linux, but with notable bugs:
 - Manhunt
 - Shrek 2
+- Tom Clancy's Splinter Cell: Chaos Theory (Versus Mode)
 - Tony Hawk's Pro Skater 4
 - The Temple of Elemental Evil
 
