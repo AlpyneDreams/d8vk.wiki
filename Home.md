@@ -2,6 +2,7 @@ Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
 - Advent Rising
+- Big Rigs: Over the Road Racing
 - 7 Wonders Magical Mystery Tour
 - Age of Mythology
 - A.I.M 2 Clan Wars
@@ -54,6 +55,5 @@ Support planned (these may work, but haven't been tested!):
 - Silent Hill 4: The Room
 - (Various Touhou games)
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
-- Big Rigs: Over the Road Racing
 - X2: The Threat
 - [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
