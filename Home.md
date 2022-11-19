@@ -23,6 +23,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Silent Hill 2
 - Silent Hill 3
 - Spider-Man 2
+- Splinter Cell
 - Syberia II
 - The Elder Scrolls III: Morrowind
 - The Lord of the Rings: The Return of the King
@@ -52,4 +53,5 @@ Support planned (these may work, but haven't been tested!):
 - (Various Touhou games)
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
 - Big Rigs: Over the Road Racing
+- X2: The Threat
 - [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
