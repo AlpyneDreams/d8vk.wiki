@@ -22,6 +22,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Mafia
 - Max Payne
 - Postal 2
+- Scrapland Remastered
 - Silent Hill 2
 - Silent Hill 3
 - Spider-Man 2
