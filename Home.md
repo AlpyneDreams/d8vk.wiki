@@ -11,6 +11,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Deus Ex: Invisible War
 - Freelancer
 - Gang Garrison 2
+- Ghost Recon
 - Grand Theft Auto III
 - Grand Theft Auto: Vice City
 - Hotline Miami
@@ -24,12 +25,11 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Silent Hill 2
 - Silent Hill 3
 - Spider-Man 2
+- Splinter Cell
 - Syberia II
 - The Elder Scrolls III: Morrowind
 - The Lord of the Rings: The Return of the King
 - The Simpsons: Hit & Run
-- Tom Clancy's Ghost Recon
-- Tom Clancy's Splinter Cell
 - True Crime: Streets of LA
 - Unreal II: The Awakening
 - Unreal Tournament 2004
@@ -37,7 +37,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 Working on Linux, but with notable bugs:
 - Manhunt
 - Shrek 2
-- Tom Clancy's Splinter Cell: Chaos Theory (Versus Mode)
+- Splinter Cell: Chaos Theory (Versus Mode)
 - Tony Hawk's Pro Skater 4
 - The Temple of Elemental Evil
 
