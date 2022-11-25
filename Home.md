@@ -34,6 +34,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - True Crime: Streets of LA
 - Unreal II: The Awakening
 - Unreal Tournament 2004
+- Worms Blast
 - XIII (Classic)
 
 Working on Linux, but with notable bugs:
