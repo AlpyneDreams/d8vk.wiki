@@ -21,7 +21,6 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Legacy of Kain: Soul Reaver 2
 - Mafia
 - Max Payne
-- Polda 4
 - Postal 2
 - Scrapland Remastered
 - Silent Hill 2
