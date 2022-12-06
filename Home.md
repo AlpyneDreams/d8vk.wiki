@@ -1,6 +1,9 @@
 Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
+- A.I.M.: Artificial Intelligence Machines
+- A.I.M. 2: Clan Wars
+- A.I.M. Racing
 - Advent Rising
 - Big Rigs: Over the Road Racing
 - 7 Wonders Magical Mystery Tour
