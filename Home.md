@@ -1,14 +1,13 @@
 Welcome to the d8vk wiki!
 
 Reported to work on Linux (may still contain bugs - test these too!):
+- 7 Wonders Magical Mystery Tour
 - A.I.M.: Artificial Intelligence Machines
 - A.I.M. 2: Clan Wars
 - A.I.M. Racing
 - Advent Rising
 - Big Rigs: Over the Road Racing
-- 7 Wonders Magical Mystery Tour
 - Age of Mythology
-- A.I.M 2 Clan Wars
 - AquaNox
 - Arma: Cold War Assault
 - Deus Ex: Invisible War
