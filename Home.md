@@ -37,6 +37,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Unreal II: The Awakening
 - Unreal Tournament 2004
 - Worms Blast
+- X2: The Threat
 - XIII (Classic)
 
 Working on Linux, but with notable bugs:
@@ -60,5 +61,4 @@ Support planned (these may work, but haven't been tested!):
 - Silent Hill 4: The Room
 - (Various Touhou games)
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
-- X2: The Threat
 - [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
