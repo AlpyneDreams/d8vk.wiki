@@ -1,4 +1,6 @@
-Welcome to the d8vk wiki!
+**If you encounter any issues** (minor or major) on any games at all, please [report a bug!](https://github.com/AlpyneDreams/d8vk/issues/new?template=bug_report.md)
+
+## Supported Games
 
 Reported to work on Linux (may still contain bugs - test these too!):
 - 7 Wonders Magical Mystery Tour
@@ -11,6 +13,8 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - AquaNox
 - Arma: Cold War Assault
 - Deus Ex: Invisible War
+- Delta Force: Black Hawk Down
+- Enclave
 - Freelancer
 - Gang Garrison 2
 - Ghost Recon
@@ -18,22 +22,28 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Grand Theft Auto: Vice City
 - Hotline Miami
 - Indiana Jones and the Emperor's Tomb
+- Judge Dredd: Dredd vs. Death
 - Killing Floor
 - Legacy of Kain: Blood Omen 2
 - Legacy of Kain: Soul Reaver 2
 - Mafia
 - Max Payne
+- Mobile Forces
 - Postal 2
+- Red Faction II
+- Rise of Nations
 - Scrapland Remastered
 - Silent Hill 2
 - Silent Hill 3
 - Spider-Man 2
 - Splinter Cell
+- Star Trek: Armada II
 - Syberia II
 - The Elder Scrolls III: Morrowind
 - The Lord of the Rings: The Return of the King
 - The Simpsons: Hit & Run
 - The Temple of Elemental Evil
+- Tony Hawk's Pro Skater 3
 - True Crime: Streets of LA
 - Unreal II: The Awakening
 - Unreal Tournament 2004
@@ -47,13 +57,11 @@ Working on Linux, but with notable bugs:
 - Splinter Cell: Chaos Theory (Versus Mode)
 - Tony Hawk's Pro Skater 4
 
-
 Known to work on Windows only (or not yet tested on Linux):
 - Metal Gear Solid 2
 - Duke Nukem Forever (2001 Build)
 
 Support planned (these may work, but haven't been tested!):
-- Source Engine Games
 - Max Payne 2
 - Sam & Max Save the World
 - Sam & Max: Beyond Time and Space
