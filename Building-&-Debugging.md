@@ -7,6 +7,10 @@ To build a dev build of d8vk, run the following handy helper script:
 
 Where `build` is your builds folder and `main` is an arbitrary name for this build.
 
+### MSVC Test Builds
+
+If you need to make a Windows MSVC build (usually only for development purposes), you will need to provide `d3d8.h`, `d3d8types.h`, and `d3d8caps.h`. They can be found [here](https://github.com/NovaRain/DXSDK_Collection/tree/master/DXSDK_Aug2007/Include) from the August 2007 DirectX 9 SDK, the last version to include these headers, subject to the DirectX SDK license. It is sufficient to put them in the root `include/` folder.
+
 # Installing
 
 If your steamapps folder is somewhere other than your home directory, export the `STEAMAPPS` environment var to point to it (steamapps, not common) first.
