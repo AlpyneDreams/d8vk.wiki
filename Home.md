@@ -14,6 +14,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Arma: Cold War Assault
 - Deus Ex: Invisible War
 - Delta Force: Black Hawk Down
+- Duke Nukem: Manhattan Project
 - Enclave
 - Freelancer
 - Gang Garrison 2
