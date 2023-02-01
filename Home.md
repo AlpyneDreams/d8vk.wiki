@@ -4,10 +4,12 @@
 
 Reported to work on Linux (may still contain bugs - test these too!):
 - 7 Wonders Magical Mystery Tour
+- Advent Rising
+- Age of Mythology
 - A.I.M.: Artificial Intelligence Machines
 - A.I.M. 2: Clan Wars
 - A.I.M. Racing
-- Advent Rising
+- Anito: Defend a Land Enraged
 - Big Rigs: Over the Road Racing
 - Broken Sword 3: The Sleeping Dragon
 - Age of Mythology
@@ -52,6 +54,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Still Life
 - Syberia II
 - The Elder Scrolls III: Morrowind
+- The Legend of Heroes: Trails in the Sky
 - The Lord of the Rings: The Return of the King
 - The Simpsons: Hit & Run
 - The Temple of Elemental Evil
@@ -68,6 +71,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 Working on Linux, but with notable bugs:
 - Manhunt
 - Shrek 2
+- Scrapland Remastered
 - Splinter Cell: Chaos Theory (Versus Mode)
 - Tony Hawk's Pro Skater 4
 
