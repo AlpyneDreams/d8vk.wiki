@@ -9,6 +9,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - A.I.M. Racing
 - Advent Rising
 - Big Rigs: Over the Road Racing
+- Broken Sword 3: The Sleeping Dragon
 - Age of Mythology
 - AquaNox
 - Arma: Cold War Assault
@@ -16,38 +17,50 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Delta Force: Black Hawk Down
 - Duke Nukem: Manhattan Project
 - Enclave
+- Europa 1400: The Guild
+- Freedom Force
 - Freelancer
 - Gang Garrison 2
 - Ghost Recon
 - Grand Theft Auto III
 - Grand Theft Auto: Vice City
+- Hidden And Dangerous 2
 - Hotline Miami
 - Indiana Jones and the Emperor's Tomb
 - Judge Dredd: Dredd vs. Death
 - Killing Floor
+- KnightShift (aka Polanie 2)
 - Legacy of Kain: Blood Omen 2
 - Legacy of Kain: Soul Reaver 2
 - Mafia
 - Max Payne
 - Mobile Forces
 - Postal 2
+- RC Cars
 - Red Faction II
 - Rise of Nations
 - Scrapland Remastered
+- Sherlock Holmes: Secret of the Silver Earring
+- Sam & Max Save the World
+- Sam & Max: Beyond Time and Space
 - Silent Hill 2
 - Silent Hill 3
 - Spider-Man 2
 - Splinter Cell
 - Star Trek: Armada II
+- Star Wars: Starfighter
+- Still Life
 - Syberia II
 - The Elder Scrolls III: Morrowind
 - The Lord of the Rings: The Return of the King
 - The Simpsons: Hit & Run
 - The Temple of Elemental Evil
+- Thief: Deadly Shadows
 - Tony Hawk's Pro Skater 3
 - True Crime: Streets of LA
 - Unreal II: The Awakening
 - Unreal Tournament 2004
+- URU: Complete Chronicles
 - Worms Blast
 - X2: The Threat
 - XIII (Classic)
@@ -64,8 +77,6 @@ Known to work on Windows only (or not yet tested on Linux):
 
 Support planned (these may work, but haven't been tested!):
 - Max Payne 2
-- Sam & Max Save the World
-- Sam & Max: Beyond Time and Space
 - Serious Sam: The First Encounter
 - Serious Sam: The Second Encounter
 - Silent Hill 4: The Room
