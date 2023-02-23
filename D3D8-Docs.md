@@ -15,3 +15,5 @@ DirectX 8 SDK (including headers and original CHM docs):
 - [8.1 Extras](https://archive.org/details/dx81sdk_extras) - (Includes Japanese docs, DX7 word docs, PDBs, 3ds Max/Maya Tools)
 - [8.0a](https://archive.org/details/dx8a_sdk)
 - [8.0](https://archive.org/details/dx8sdk)
+
+You can generate HTML from chm docs using [archmage](https://github.com/dottedmag/archmage) and probably other tools.
