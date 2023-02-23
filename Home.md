@@ -60,6 +60,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - The Simpsons: Hit & Run
 - The Temple of Elemental Evil
 - Thief: Deadly Shadows
+- Touhou Koumakyou: ~ the Embodiment of Scarlet Devil
 - Tony Hawk's Pro Skater 3
 - True Crime: Streets of LA
 - Unreal II: The Awakening
