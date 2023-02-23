@@ -9,7 +9,7 @@ Direct3D 8 headers:
 - You can get the D3D8 headers from [older versions of the DirectX 9 SDK](https://github.com/NovaRain/DXSDK_Collection).
 - apitrace also maintains copies [here](https://github.com/apitrace/dxsdk)
 
-DirectX 8 docs (including Direct3D) can be found in the DirectX 8 SDK:
+DirectX 8 SDK (including original CHM docs):
 - [8.1 Full](https://archive.org/details/dx81sdk_full) - The full final DirectX 8 SDK with docs.
 - [8.1b](https://archive.org/details/dx81b_sdk)
 - [8.1 Extras](https://archive.org/details/dx81sdk_extras) - (Includes Japanese docs, DX7 word docs, PDBs, 3ds Max/Maya Tools)
