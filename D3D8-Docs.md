@@ -1,7 +1,7 @@
 Direct3D (or "Microsoft® Direct3D®" as the docs exclusively refer to it) is the hardware accelerated graphics component of DirectX, which is a pretty large collection of low level libraries for Windows. Documentation for Direct3D 9 is still pretty common, but Direct3D 8 is hard to come by. This page aims to collect all that information in one place.
 
 - [DirectX 8 documentation](https://alpyne.me/archive/dx8/) (unofficial mirror)
-- [Direct3D 9 documentation](https://learn.microsoft.com/en-us/windows/win32/api/_direct3d9/)
+- [Direct3D 9 documentation](https://learn.microsoft.com/en-us/windows/win32/api/_direct3d9/) (official)
 - [Display driver design guidelines](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/)
   - [Direct3D Shader Codes](https://learn.microsoft.com/en-us/windows-hardware/drivers/display/direct3d-shader-codes) - Essential to understand compiled/assembly VS and PS shaders.
 
