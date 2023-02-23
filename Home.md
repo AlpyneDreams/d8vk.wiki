@@ -39,6 +39,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Mobile Forces
 - Postal 2
 - RC Cars
+- Red Faction
 - Red Faction II
 - Rise of Nations
 - Scrapland Remastered
