@@ -63,11 +63,10 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Red Faction II
 - Rhiannon: Curse of the Four Branches
 - Rise of Nations
-- Scrapland Remastered
-- Sherlock Holmes: Secret of the Silver Earring
 - Sam & Max Save the World
 - Sam & Max: Beyond Time and Space
 - Scrapland Remastered
+- Sherlock Holmes: Secret of the Silver Earring
 - Silent Hill 2
 - Silent Hill 3
 - Silent Hill 4: The Room
