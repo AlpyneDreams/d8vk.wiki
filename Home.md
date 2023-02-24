@@ -11,6 +11,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - A.I.M. Racing
 - Anito: Defend a Land Enraged
 - Big Rigs: Over the Road Racing
+- Brigade E5: New Jagged Union
 - Broken Sword 3: The Sleeping Dragon
 - Age of Mythology
 - AquaNox
