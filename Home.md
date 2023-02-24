@@ -36,6 +36,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Legacy of Kain: Blood Omen 2
 - Legacy of Kain: Soul Reaver 2
 - Mafia
+- Massive Assault
 - Max Payne
 - Mobile Forces
 - Postal 2
