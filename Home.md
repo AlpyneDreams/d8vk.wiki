@@ -106,7 +106,9 @@ Known to work on Windows only (or not yet tested on Linux):
 
 Support planned (these may work, but haven't been tested!):
 - Max Payne 2
-- Serious Sam: The First Encounter
-- Serious Sam: The Second Encounter
 - (Various Touhou games)
 - [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
+
+Support blocked by external factors:
+- Serious Sam: The First Encounter
+- Serious Sam: The Second Encounter
