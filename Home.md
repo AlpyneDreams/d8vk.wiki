@@ -22,11 +22,13 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Chaser
 - Conflict: Desert Storm
 - Cossacks II: Battle for Europe
+- Curse: The Eye of Isis
 - Deus Ex: Invisible War
 - Delta Force: Black Hawk Down
 - Duke Nukem: Manhattan Project
 - Enclave
 - Europa 1400: The Guild
+- Final Fantasy XI Online
 - Freedom Fighters
 - Freedom Force
 - Freelancer
