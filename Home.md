@@ -56,6 +56,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Mobile Forces
 - Moto Racer 3
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
+- Port Royale 2
 - Postal 2
 - RC Cars
 - Red Faction
