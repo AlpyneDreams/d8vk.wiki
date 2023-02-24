@@ -15,6 +15,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Age of Mythology
 - AquaNox
 - Arma: Cold War Assault
+- Cossacks II: Battle for Europe
 - Deus Ex: Invisible War
 - Delta Force: Black Hawk Down
 - Duke Nukem: Manhattan Project
