@@ -68,6 +68,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Silent Hill 2
 - Silent Hill 3
 - Silent Hill 4: The Room
+- Sniper Elite: Berlin 1945
 - Spider-Man 2
 - Splinter Cell
 - Star Trek: Armada II
