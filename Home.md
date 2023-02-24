@@ -67,6 +67,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Sherlock Holmes: Secret of the Silver Earring
 - Sam & Max Save the World
 - Sam & Max: Beyond Time and Space
+- Scrapland Remastered
 - Silent Hill 2
 - Silent Hill 3
 - Silent Hill 4: The Room
@@ -97,7 +98,6 @@ Reported to work on Linux (may still contain bugs - test these too!):
 Working on Linux, but with notable bugs:
 - Manhunt
 - Shrek 2
-- Scrapland Remastered
 - Splinter Cell: Chaos Theory (Versus Mode)
 - Tony Hawk's Pro Skater 4
 
