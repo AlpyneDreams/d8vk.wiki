@@ -14,6 +14,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Anito: Defend a Land Enraged
 - Another World: 15th Anniversary Edition
 - Big Rigs: Over the Road Racing
+- BorderZone
 - Brigade E5: New Jagged Union
 - Broken Sword 3: The Sleeping Dragon
 - Age of Mythology
