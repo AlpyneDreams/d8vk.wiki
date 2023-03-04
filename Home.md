@@ -2,7 +2,7 @@
 
 ## Supported Games
 
-Games that currently *only* run on d8vk:
+Games that currently *only* run on Linux with d8vk:
 - Empires: Dawn of the Modern World
 
 Reported to work on Linux (may still contain bugs - test these too!):
