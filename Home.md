@@ -2,6 +2,9 @@
 
 ## Supported Games
 
+Games that *only* run on d8vk:
+- Empires: Dawn of the Modern World
+
 Reported to work on Linux (may still contain bugs - test these too!):
 - 7 Wonders Magical Mystery Tour
 - 18 Wheels of Steel: Across America
