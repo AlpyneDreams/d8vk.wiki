@@ -18,6 +18,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Another World: 15th Anniversary Edition
 - ARMA: Cold War Assault
 - Big Rigs: Over the Road Racing
+- Blitzkrieg Anthology
 - BorderZone
 - Brigade E5: New Jagged Union
 - Broken Sword 3: The Sleeping Dragon
@@ -28,8 +29,9 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Conflict: Desert Storm
 - Cossacks II: Battle for Europe
 - Curse: The Eye of Isis
-- Deus Ex: Invisible War
 - Delta Force: Black Hawk Down
+- Desert Thunder
+- Deus Ex: Invisible War
 - Duke Nukem: Manhattan Project
 - Empires: Dawn of the Modern World
 - Enclave
