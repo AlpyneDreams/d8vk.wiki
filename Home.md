@@ -59,6 +59,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Mafia
 - Massive Assault
 - Max Payne
+- Max Payne 2
 - MegaRace 3
 - Mobile Forces
 - Moto Racer 3
@@ -113,7 +114,6 @@ Known to work on Windows only (or not yet tested on Linux):
 - Duke Nukem Forever (2001 Build)
 
 Support planned (these may work, but haven't been tested!):
-- Max Payne 2
 - (Various Touhou games)
 - [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
 
