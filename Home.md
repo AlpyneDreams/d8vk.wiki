@@ -28,6 +28,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Deus Ex: Invisible War
 - Delta Force: Black Hawk Down
 - Duke Nukem: Manhattan Project
+- Empires: Dawn of the Modern World
 - Enclave
 - Europa 1400: The Guild
 - Final Fantasy XI Online
