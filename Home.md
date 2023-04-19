@@ -94,6 +94,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Thief: Deadly Shadows
 - Touhou Koumakyou: ~ the Embodiment of Scarlet Devil
 - Tony Hawk's Pro Skater 3
+- Tony Hawk's Pro Skater 4
 - True Crime: Streets of LA
 - Unreal II: The Awakening
 - Unreal Tournament 2004
@@ -107,7 +108,6 @@ Working on Linux, but with notable bugs:
 - Manhunt
 - Shrek 2
 - Splinter Cell: Chaos Theory (Versus Mode)
-- Tony Hawk's Pro Skater 4
 
 Known to work on Windows only (or not yet tested on Linux):
 - Metal Gear Solid 2
