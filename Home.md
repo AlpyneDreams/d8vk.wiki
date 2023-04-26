@@ -32,6 +32,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Delta Force: Black Hawk Down
 - Desert Thunder
 - Deus Ex: Invisible War
+- Duke Nukem Forever (2001)
 - Duke Nukem: Manhattan Project
 - Empires: Dawn of the Modern World
 - Enclave
@@ -61,6 +62,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Max Payne
 - Max Payne 2
 - MegaRace 3
+- Metal Gear Solid 2: Substance
 - Mobile Forces
 - Moto Racer 3
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
@@ -108,10 +110,6 @@ Working on Linux, but with notable bugs:
 - Manhunt
 - Shrek 2
 - Splinter Cell: Chaos Theory (Versus Mode)
-
-Known to work on Windows only (or not yet tested on Linux):
-- Metal Gear Solid 2
-- Duke Nukem Forever (2001 Build)
 
 Support planned (these may work, but haven't been tested!):
 - (Various Touhou games)
