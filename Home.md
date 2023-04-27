@@ -87,6 +87,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Star Trek: Armada II
 - Star Wars: Starfighter
 - Still Life
+- Supreme Ruler 2010
 - Syberia II
 - The Elder Scrolls III: Morrowind
 - The Legend of Heroes: Trails in the Sky
@@ -105,6 +106,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - X2: The Threat
 - XIII (Classic)
 - Ys VI: The Ark of Napishtim
+- Zwei: The Ilvard Insurrection
 
 Working on Linux, but with notable bugs:
 - Manhunt
