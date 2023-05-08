@@ -102,6 +102,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Unreal II: The Awakening
 - Unreal Tournament 2004
 - URU: Complete Chronicles
+- Warcraft III: Reign of Chaos
 - Worms Blast
 - X2: The Threat
 - XIII (Classic)
