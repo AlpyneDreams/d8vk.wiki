@@ -16,15 +16,13 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - A.I.M. Racing
 - Anito: Defend a Land Enraged
 - Another World: 15th Anniversary Edition
+- AquaNox
 - ARMA: Cold War Assault
 - Big Rigs: Over the Road Racing
 - Blitzkrieg Anthology
 - BorderZone
 - Brigade E5: New Jagged Union
 - Broken Sword 3: The Sleeping Dragon
-- Age of Mythology
-- AquaNox
-- Arma: Cold War Assault
 - Chaser
 - Conflict: Desert Storm
 - Cossacks II: Battle for Europe
