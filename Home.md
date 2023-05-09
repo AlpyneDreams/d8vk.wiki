@@ -4,6 +4,7 @@
 
 Games that currently *only* run on Linux with d8vk:
 - Empires: Dawn of the Modern World
+- Pure Pinball 2.0 Redux
 
 Reported to work on Linux (may still contain bugs - test these too!):
 - 7 Wonders Magical Mystery Tour
@@ -118,7 +119,6 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Pro Evolution Soccer 6
 - Project Eden
 - Pro Race Driver (aka TOCA Race Driver, DTM Race Driver, V8 Supercars: Race Driver)
-- Pure Pinball 2.0 Redux
 - Railroad Tycoon 3
 - RalliSport Challenge
 - Rayman 3 (with [Better Rayman 3](https://raymanpc.com/forum/viewtopic.php?p=992390&sid=a7a0f8f8607aa1ec50bf95b0c6d59919#p992390))
