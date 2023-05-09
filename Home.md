@@ -11,6 +11,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - 18 Wheels of Steel: Hard Truck
 - Advent Rising
 - Age of Mythology
+- Apache AH-64 Air Assault
 - A.I.M.: Artificial Intelligence Machines
 - A.I.M. 2: Clan Wars
 - A.I.M. Racing
@@ -18,23 +19,33 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Another World: 15th Anniversary Edition
 - AquaNox
 - ARMA: Cold War Assault
+- Battlefield 1942
 - Big Rigs: Over the Road Racing
 - Blitzkrieg Anthology
+- BloodRayne
+- BloodRayne 2
+- BlowOut
 - BorderZone
 - Brigade E5: New Jagged Union
 - Broken Sword 3: The Sleeping Dragon
 - Chaser
+- Command & Conquer: Generals
+- Command & Conquer: Generals - Zero Hour
+- Commandos 3
 - Conflict: Desert Storm
 - Cossacks II: Battle for Europe
 - Curse: The Eye of Isis
 - Delta Force: Black Hawk Down
 - Desert Thunder
+- Desert Law
 - Deus Ex: Invisible War
 - Duke Nukem Forever (2001)
 - Duke Nukem: Manhattan Project
 - Empires: Dawn of the Modern World
 - Enclave
 - Europa 1400: The Guild
+- FATE
+- FireStarter
 - Final Fantasy XI Online
 - Freedom Fighters
 - Freedom Force
@@ -45,28 +56,44 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Grand Theft Auto: Vice City
 - Guilty Gear Isuka
 - Guilty Gear X2 #Reload
+- Haegemonia: Legions of Iron
+- Haegemonia: The Solon Heritage
 - Hidden And Dangerous 2
+- Hitman: Contracts
 - Hotline Miami
+- Hover Ace
 - I.G.I. 2: Covert Strike
 - Indiana Jones and the Emperor's Tomb
+- Inquisitor
+- Iron Storm
 - Judge Dredd: Dredd vs. Death
 - Killing Floor
 - KnightShift (aka Polanie 2)
 - Legacy of Kain: Blood Omen 2
 - Legacy of Kain: Soul Reaver 2
+- Let's Ride: Silver Buckle Stables
 - Lords of the Realm III
 - Mafia
 - Massive Assault
 - Max Payne
 - Max Payne 2
 - MegaRace 3
+- Metal Gear (MSX 2 emulated version)
 - Metal Gear Solid 2: Substance
 - Mobile Forces
 - Moto Racer 3
+- Need for Speed III: Hot Pursuit
+- Need for Speed: High Stakes
 - No One Lives Forever 2: A Spy in H.A.R.M.'s Way
+- Nosferatu: The Wrath of Malachi
 - Port Royale 2
 - Postal 2
 - Pro Evolution Soccer 6
+- Project Eden
+- Pure Pinball 2.0 Redux
+- Railroad Tycoon 3
+- Rayman 3 (with [Better Rayman 3](https://raymanpc.com/forum/viewtopic.php?p=992390&sid=a7a0f8f8607aa1ec50bf95b0c6d59919#p992390))
+- Restaurant Empire
 - RC Cars
 - Red Faction
 - Red Faction II
@@ -79,6 +106,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Silent Hill 2
 - Silent Hill 3
 - Silent Hill 4: The Room
+- Smash Up Derby
 - Sniper Elite: Berlin 1945
 - Spider-Man 2
 - Splinter Cell
@@ -86,10 +114,12 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Star Wars: Starfighter
 - Still Life
 - Supreme Ruler 2010
+- Supreme Ruler 2020 Gold
 - Syberia II
 - The Elder Scrolls III: Morrowind
 - The Legend of Heroes: Trails in the Sky
 - The Lord of the Rings: The Return of the King
+- The Moment of Silence
 - The Simpsons: Hit & Run
 - The Temple of Elemental Evil
 - Thief: Deadly Shadows
@@ -101,6 +131,8 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Unreal Tournament 2004
 - URU: Complete Chronicles
 - Warcraft III
+- Warrior Kings
+- Warrior Kings: Battles
 - Worms Blast
 - X2: The Threat
 - XIII (Classic)
