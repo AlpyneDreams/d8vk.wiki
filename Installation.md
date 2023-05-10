@@ -3,7 +3,6 @@ To install d8vk to the default Wine prefix:
 ```sh
 ./setup_d3d8.sh install --no-proton
 ```
-Set `WINEPREFIX` if you want to install to a [custom Wine prefix](https://linuxconfig.org/using-wine-prefixes).
 
 ## Proton
 To install d8vk for Proton - Experimental (for use with Steam):
@@ -25,4 +24,5 @@ To install a separate custom Proton version (named `Proton-D8VK`):
 
 ## Tips
 - Add `--symlink` if you're developing so you don't have to constantly reinstall. But note that this might not work across separate drives or filesystems.
-- If your steamapps folder is somewhere other than your home directory, export the `STEAMAPPS` environment var to point to it (steamapps, not common) first. You can also set `PROTON` to install to a specific Proton version other than Proton - Experimental
+- If your steamapps folder is somewhere other than your home directory, export the `STEAMAPPS` environment var to point to it (steamapps, not common) first. You can also set `PROTON` to install to a specific Proton version other than Proton - Experimental]
+- Set `WINEPREFIX` if you want to install to a [custom Wine prefix](https://linuxconfig.org/using-wine-prefixes).
