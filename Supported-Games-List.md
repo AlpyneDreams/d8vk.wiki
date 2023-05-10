@@ -1,4 +1,4 @@
-## This list is no longer updated.
+## This list is no longer updated with new games.
 This list is no longer updated as most games work with d8vk and there are too many games to keep track of.
 
 ## If a game isn't in [this list](https://github.com/AlpyneDreams/d8vk/wiki#currently-broken-games), then it probably works!
