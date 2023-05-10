@@ -81,6 +81,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Indiana Jones and the Emperor's Tomb
 - Inquisitor
 - Iron Storm
+- Jaws Unleashed
 - James Bond 007: Nightfire
 - Judge Dredd: Dredd vs. Death
 - Kelly Slater's Pro Surfer
