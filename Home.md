@@ -1,200 +1,56 @@
 **If you encounter any issues** (minor or major) on any games at all, please [report a bug!](https://github.com/AlpyneDreams/d8vk/issues/new?template=bug_report.md)
 
-## Supported Games
 
-Games that currently *only* run on Linux with d8vk:
-- Empires: Dawn of the Modern World
-- Pure Pinball 2.0 Redux
+## FAQ
 
-Reported to work on Linux (may still contain bugs - test these too!):
-- 7 Wonders Magical Mystery Tour
-- 18 Wheels of Steel: Across America
-- 18 Wheels of Steel: Hard Truck
-- Advent Rising
-- Age of Mythology
-- Apache AH-64 Air Assault
-- A.I.M.: Artificial Intelligence Machines
-- A.I.M. 2: Clan Wars
-- A.I.M. Racing
-- Alexander
-- Anito: Defend a Land Enraged
-- Another World: 15th Anniversary Edition
-- AquaNox
-- ARMA: Cold War Assault
-- Batman: Vengeance
-- Battlefield 1942
-- Billy Hatcher and the Giant Egg
-- Big Rigs: Over the Road Racing
-- Blitzkrieg Anthology
-- BloodRayne
-- BloodRayne: Terminal Cut
-- BloodRayne 2
-- BlowOut
-- BorderZone
-- Brigade E5: New Jagged Union
-- Broken Sword 3: The Sleeping Dragon
-- Chaser
-- Chicken Little
-- Chrome
-- Command & Conquer: Generals
-- Command & Conquer: Generals - Zero Hour
-- Commandos 3
-- Conflict: Desert Storm
-- Cossacks II: Battle for Europe
-- Curse: The Eye of Isis
-- Delta Force: Black Hawk Down
-- Desert Thunder
-- Desert Law
-- Daemon Vector
-- Deus Ex: Invisible War
-- Duke Nukem Forever (2001)
-- Duke Nukem: Manhattan Project
-- Empires: Dawn of the Modern World
-- Empire Earth II
-- Enclave
-- Europa 1400: The Guild
-- Evil Dead: Regeneration
-- FATE
-- FireStarter
-- Final Fantasy XI Online
-- Freedom Fighters
-- Freedom Force
-- Freelancer
-- Gang Garrison 2
-- Ghost Recon
-- Grand Theft Auto III
-- Grand Theft Auto: Vice City
-- Guilty Gear Isuka
-- Guilty Gear X2 #Reload
-- Haegemonia: Legions of Iron
-- Haegemonia: The Solon Heritage
-- Harry Potter and the Prisoner of Azkaban
-- Harry Potter: Quidditch World Cup
-- Hidden And Dangerous 2
-- Hitman: Contracts
-- The Hobbit
-- Hotline Miami
-- Hulk
-- The House of the Dead III
-- Hover Ace
-- I.G.I. 2: Covert Strike
-- Indiana Jones and the Emperor's Tomb
-- Inquisitor
-- Iron Storm
-- Jaws Unleashed
-- James Bond 007: Nightfire
-- Judge Dredd: Dredd vs. Death
-- Kelly Slater's Pro Surfer
-- Killing Floor
-- KnightShift (aka Polanie 2)
-- Knights of the Temple: Infernal Crusade
-- Legacy of Kain: Blood Omen 2
-- Legacy of Kain: Soul Reaver 2
-- Let's Ride: Silver Buckle Stables
-- Lords of the Realm III
-- Madagascar
-- Mafia
-- Massive Assault
-- Max Payne
-- Max Payne 2
-- Meet the Robinsons
-- MegaRace 3
-- Marc Eckō's Getting Up: Contents Under Pressure
-- Metal Gear (MSX 2 emulated version)
-- Metal Gear Solid 2: Substance
-- Mobile Forces
-- Moto Racer 3
-- NASCAR Thunder 2003
-- Need for Speed III: Hot Pursuit
-- Need for Speed: High Stakes
-- No One Lives Forever 2: A Spy in H.A.R.M.'s Way
-- Nosferatu: The Wrath of Malachi
-- Obscure
-- Outlaw Golf
-- Paris-Dakar Rally
-- Port Royale 2
-- Postal 2
-- Pro Evolution Soccer 3
-- Pro Evolution Soccer 4
-- Pro Evolution Soccer 5
-- Pro Evolution Soccer 6
-- Project Eden
-- Pro Race Driver (aka TOCA Race Driver, DTM Race Driver, V8 Supercars: Race Driver)
-- Railroad Tycoon 3
-- RalliSport Challenge
-- Rayman 3 (with [Better Rayman 3](https://raymanpc.com/forum/viewtopic.php?p=992390&sid=a7a0f8f8607aa1ec50bf95b0c6d59919#p992390))
-- Restaurant Empire
-- RC Cars
-- Red Faction
-- Red Faction II
-- Rhiannon: Curse of the Four Branches
-- Rise of Nations
-- Sam & Max Save the World
-- Sam & Max: Beyond Time and Space
-- Scrapland Remastered
-- Shadow of Destiny (aka Shadow of Memories)
-- Shark Tale
-- Sherlock Holmes: Secret of the Silver Earring
-- Shrek Super Slam
-- Silent Hill 2
-- Silent Hill 3
-- Silent Hill 4: The Room
-- Singles: Flirt Up Your Life
-- Smash Up Derby
-- Sniper Elite: Berlin 1945
-- Spider-Man 2
-- Splinter Cell
-- Starsky & Hutch
-- Star Trek: Armada II
-- Star Wars: Starfighter
-- Still Life
-- Supreme Ruler 2010
-- Supreme Ruler 2020 Gold
-- Syberia II
-- Terminator 3: Rise of the Machines
-- Test Drive 7
-- The Elder Scrolls III: Morrowind
-- The Legend of Heroes: Trails in the Sky
-- The Lord of the Rings: The Return of the King
-- The Moment of Silence
-- The Simpsons: Hit & Run
-- The Temple of Elemental Evil
-- The Punisher
-- Thief: Deadly Shadows
-- Touhou Koumakyou: ~ the Embodiment of Scarlet Devil
-- Tony Hawk's Pro Skater 3
-- Tony Hawk's Pro Skater 4
-- True Crime: New York City
-- True Crime: Streets of LA
-- Unreal II: The Awakening
-- Unreal Tournament 2004
-- URU: Complete Chronicles
-- Virtua Tennis
-- V-Rally 3
-- Warcraft III
-- Warrior Kings
-- Warrior Kings: Battles
-- World Racing
-- Worms Blast
-- X2: The Threat
-- XIII (Classic)
-- X-Men Legends II: Rise of Apocalypse
-- X-Men 2: Wolverine's Revenge (aka X2: Wolverine's Revenge)
-- Ys VI: The Ark of Napishtim
-- Zwei: The Ilvard Insurrection
+### Which games work with d8vk?
+- The overwhelming majority [DirectX 8 games](https://www.pcgamingwiki.com/wiki/List_of_Direct3D_8_games) will work perfectly with d8vk, with only a few exceptions.
+    
+  - However, if you're running them in Wine or Proton (i.e. in Steam), you may need other workarounds unrelated to d8vk (e.g. using winetricks/protontricks). Always check [ProtonDB](https://www.protondb.com/), the [Wine Application Database](https://appdb.winehq.org/), or elsewhere on the internet to see if any workarounds are needed. Some games may work with d8vk on Windows, but not at all on Wine.
 
-Working on Linux, but with notable bugs:
+  - Please see our [list of problem games](#currently-broken-games) or our [bug tracker](https://github.com/AlpyneDreams/d8vk/issues) if want to check if a specific game might have issues.
+
+  - Here's just a few games that should work flawlessly on Linux with d8vk:
+    | Games                                   |                                 |                                  |                          |
+    |-----------------------------------------|---------------------------------|----------------------------------|--------------------------|
+    | Another World: 15th Anniversary Edition | Hitman: Contracts               | Need for Speed: High Stakes      | Silent Hill 4: The Room  |
+    | ARMA: Cold War Assault                  | Hotline Miami                   | Postal 2                         | The Simpsons: Hit & Run  |
+    | Battlefield 1942                        | Killing Floor                   | Railroad Tycoon 3                | Splinter Cell            |
+    | Big Rigs: Over the Road Racing          | Mafia                           | Red Faction                      | Thief: Deadly Shadows    |
+    | Command & Conquer: Generals             | Max Payne                       | Red Faction II                   | Tony Hawk's Pro Skater 3 |
+    | Deus Ex: Invisible War                  | Max Payne 2                     | Sam & Max Save the World         | Tony Hawk's Pro Skater 4 |
+    | The Elder Scrolls III: Morrowind        | Metal Gear Solid 2: Substance   | Sam & Max: Beyond Time and Space | Unreal II: The Awakening |
+    | Grand Theft Auto III                    | Motor City Online               | Silent Hill 2                    | Unreal Tournament 2004   |
+    | Grand Theft Auto: Vice City             | Need for Speed III: Hot Pursuit | Silent Hill 3                    | Warcraft III             |
+
+    - [And many more...](https://github.com/AlpyneDreams/d8vk/wiki/Supported-Games-List) (The full list is no longer updated.)
+
+  - If a game doesn't work with d8vk, but works with other implementations of Direct3D 8, then please [report a bug!](https://github.com/AlpyneDreams/d8vk/issues/new?template=bug_report.md)
+
+### Is d8vk better than WineD3D?
+- **<u>Yes</u>**, d8vk is faster and offers better compatibility and stability than WineD3D in the vast majority of cases.
+
+  - If you have an **<u>Intel integrated GPU</u>**, you may find that performance is sometimes worse than WineD3D with its OpenGL backend. This is a problem we've inherited from dxvk and not something we can address. Advancements in the ANV driver in mesa may improve things in the future. It may still be worth your time to try d8vk to compare with WineD3D.
+
+### Is d8vk better than using [d3d8to9](https://github.com/crosire/d3d8to9) with dxvk?
+- **<u>Yes</u>**, in most cases d8vk will provide better performance and compatibility than d3d8to9.
+
+  - The goal of d3d8to9 is to directly translate API calls, not to fully support Direct3D 8 or Wine, unlike d8vk, which has more features, better performance and hand-curated configurations for individual games like dxvk. See [here](https://github.com/AlpyneDreams/d8vk/issues/114#issuecomment-1454666013) for more info.
+
+### Can I use d8vk on Windows?
+- Yes, however, like dxvk, it is not officially supported. See [here](https://github.com/doitsujin/dxvk/wiki/Windows) for more.
+
+## Currently Broken Games
+The following games might work, but last time we tested them, there were either notable issues or they did not work at all.
+
+If a game isn't in this list, and it doesn't have an [open issue](https://github.com/AlpyneDreams/d8vk/issues), then it probably works with d8vk!
+
 - Chaos Legion
 - Evil Dead: Hail to the King
 - Manhunt
+- Serious Sam: The First Encounter
+- Serious Sam: The Second Encounter
 - Shrek 2
 - Sonic Heroes
 - Splinter Cell: Chaos Theory (Versus Mode)
-
-Support planned (these may work, but haven't been tested!):
-- (Various Touhou games)
-- [And many more...](https://www.pcgamingwiki.com/wiki/List_of_DirectX_8_games)
-
-Support blocked by external factors:
-- Serious Sam: The First Encounter
-- Serious Sam: The Second Encounter
+- Any game with an [open issue](https://github.com/AlpyneDreams/d8vk/issues)
