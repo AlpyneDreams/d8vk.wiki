@@ -95,6 +95,7 @@ Reported to work on Linux (may still contain bugs - test these too!):
 - Lords of the Realm III
 - Madagascar
 - Mafia
+- Manhunt
 - Massive Assault
 - Max Payne
 - Max Payne 2
@@ -187,7 +188,6 @@ Reported to work on Linux (may still contain bugs - test these too!):
 Working on Linux, but with notable bugs:
 - Chaos Legion
 - Evil Dead: Hail to the King
-- Manhunt
 - Shrek 2
 - Sonic Heroes
 - Splinter Cell: Chaos Theory (Versus Mode)
