@@ -27,6 +27,9 @@
 
   - If a game doesn't work with d8vk, but works with other implementations of Direct3D 8, then please [report a bug!](https://github.com/AlpyneDreams/d8vk/issues/new?template=bug_report.md)
 
+### How do I install d8vk?
+- See [here](https://github.com/AlpyneDreams/d8vk/wiki/Installation).
+
 ### Is d8vk better than WineD3D?
 - **<u>Yes</u>**, d8vk is faster and offers better compatibility and stability than WineD3D in the vast majority of cases.
 
