@@ -1,3 +1,5 @@
+This list is no longer updated as most games work with d8vk and there are too many games to keep track of.
+
 ## If a game isn't in this list, then it probably works!
 
 Games that currently *only* run on Linux with d8vk:
