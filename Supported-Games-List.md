@@ -1,7 +1,7 @@
 ## This list is no longer updated.
 This list is no longer updated as most games work with d8vk and there are too many games to keep track of.
 
-## If a game isn't in [this list](https://github.com/AlpyneDreams/d8vk/wiki/Installation), then it probably works!
+## If a game isn't in [this list](https://github.com/AlpyneDreams/d8vk/wiki#currently-broken-games), then it probably works!
 
 Games that currently *only* run on Linux with d8vk:
 - Empires: Dawn of the Modern World
