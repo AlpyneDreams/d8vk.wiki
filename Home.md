@@ -57,6 +57,3 @@ If a game isn't in this list, and it doesn't have an [open issue](https://github
 - Splinter Cell: Chaos Theory (Versus Mode)
 - Star Wars: Republic Commando (disable Squad Shadows)
 - Any game with an [open issue](https://github.com/AlpyneDreams/d8vk/issues)
-
-Fixed in next release:
-- Manhunt
